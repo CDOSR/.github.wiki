@@ -17,16 +17,16 @@ Welcome to CoderDojo Oradea Space Robotics! This guide will help you get set up 
 #### Install Required Software
 
 **Basic Tools:**
-- Git [Download](https://git-scm.com/downloads)
-- GitHub Desktop (optional, [[Download](https://desktop.github.com/)](https://desktop.github.com/))
-- Visual Studio Code ([[Download](https://code.visualstudio.com/)](https://code.visualstudio.com/))
+- Git ([https://git-scm.com/downloads](https://git-scm.com/downloads))
+- GitHub Desktop (optional, [https://desktop.github.com/](https://desktop.github.com/))
+- Visual Studio Code ([https://code.visualstudio.com/](https://code.visualstudio.com/))
 
 **Programming Tools:**
-- Python 3.10+ ([[Download](https://www.python.org/downloads/)](https://www.python.org/downloads/))
-- Arduino IDE ([[Download](https://www.arduino.cc/en/software)](https://www.arduino.cc/en/software)) or PlatformIO ([[Download](https://platformio.org/install)](https://platformio.org/install))
+- Python 3.10+ ([https://www.python.org/downloads/](https://www.python.org/downloads/))
+- Arduino IDE ([https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)) or PlatformIO ([https://platformio.org/install](https://platformio.org/install))
 
 **Hardware Design:**
-- KiCad for PCB design ([[Download](https://kicad.org/download/)](https://kicad.org/download/))
+- KiCad for PCB design ([https://kicad.org/download/](https://kicad.org/download/))
 - Fusion 360 for 3D modeling
 
 #### Configure Git
@@ -101,7 +101,6 @@ Our project repositories typically follow this structure:
 repository/
 ├── hardware/             # Hardware designs
 ├── firmware/             # Embedded code
-
 ├── data/                 # Data collection and analysis
 ├── documentation/        # Project documentation
 └── assets/               # Media files
@@ -154,7 +153,7 @@ Don't hesitate to ask for help! Here's how:
 
 After completing this guide:
 1. Review our [Team Resources](./Team-Resources) page
-2. Check out the [[current project milestones](https://github.com/CDOSR/CanSat2025/milestones)](https://github.com/CDOSR/CanSat2025/milestones)
+2. Check out the [current project milestones](https://github.com/CDOSR/CanSat2025/milestones)
 3. Attend the next team meeting (see calendar)
 4. Schedule a check-in with your mentor
 
