@@ -17,7 +17,7 @@ Welcome to CoderDojo Oradea Space Robotics! This guide will help you get set up 
 #### Install Required Software
 
 **Basic Tools:**
-- Git ([[Download](https://git-scm.com/downloads)](https://git-scm.com/downloads))
+- Git [Download](https://git-scm.com/downloads)
 - GitHub Desktop (optional, [[Download](https://desktop.github.com/)](https://desktop.github.com/))
 - Visual Studio Code ([[Download](https://code.visualstudio.com/)](https://code.visualstudio.com/))
 
